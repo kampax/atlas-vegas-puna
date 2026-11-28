@@ -7,6 +7,8 @@ Todo cambio de datos sigue el procedimiento de PROCESO.md:
 
 ## Reglas para el asistente
 
+- Las fotos nuevas se incorporan con `herramientas/agregar_fotos.py` (primero con `--simular`),
+  no armando las entradas de `fotos.json` a mano.
 - Después de tocar `data/`, `fotos/`, `miniaturas/` o el README, correr
   `python herramientas/actualizar_readme.py` y `python herramientas/validar_datos.py`.
   No dar un cambio por terminado si el validador tiene errores.

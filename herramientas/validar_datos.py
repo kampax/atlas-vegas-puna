@@ -134,7 +134,8 @@ def main():
         }
         for k, v in esperado.items():
             if resumen.get(k) != v:
-                errores.append(f"resumen.{k} de fotos.json vale {resumen.get(k)!r} y debería ser {v!r}")
+                errores.append(f"resumen.{k} de fotos.json vale {resumen.get(k)!r} y debería ser {v!r} "
+                               "(corregir con python herramientas/agregar_fotos.py --solo-resumen)")
 
     # README
     actual, nuevo = readme_actualizado()
